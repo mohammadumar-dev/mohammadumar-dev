@@ -17,26 +17,16 @@ AI/ML · Backend · Frontend · Cloud & DevOps — full-stack delivery built on 
 
 ---
 
-### GitHub activity
+### My 2026 in code
 
-<!--
-  prefers-color-scheme picks the right variant automatically on github.com;
-  the plain <img> fallback covers renderers that don't support <picture>
-  (some IDE previews, older clients).
+[![My 2026 in code: 1,638 contributions, 1,308 commits, 148 merged pull requests, and half of it after dark](https://mushaikh.dev/images/wrap/2026/readme-card.png)](https://mushaikh.dev/2026)
 
-  ?v=<date> is bumped daily by .github/workflows/refresh-card.yml so GitHub's
-  camo proxy fetches a fresh render instead of replaying its cached copy.
--->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://mohammadumar.vercel.app/api/github-card/dark.svg?v=2026-12-31" />
-  <source media="(prefers-color-scheme: light)" srcset="https://mohammadumar.vercel.app/api/github-card/light.svg?v=2026-12-31" />
-  <img src="https://mohammadumar.vercel.app/api/github-card/light.svg?v=2026-12-31" alt="Mohammad Umar Shaikh's GitHub activity — contributions, PR velocity, languages and 26-week signal" width="900" />
-</picture>
+**[Tap through the full story](https://mushaikh.dev/2026)**, with sound.
 
 ---
 
 <div align="center">
 
-**[Portfolio](https://mohammadumar.vercel.app)** · **[Resume](./resume.md)** · **[Email](mailto:mohammadumar.dev@gmail.com)**
+**[Portfolio](https://mushaikh.dev)** · **[Resume](./resume.md)** · **[Email](mailto:mohammadumar.dev@gmail.com)**
 
 </div>
